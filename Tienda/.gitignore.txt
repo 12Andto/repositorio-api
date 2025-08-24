@@ -1,0 +1,25 @@
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Configuración de editores
+.vscode/
+.idea/
+
+# Dependencias de PHP (si usas Composer)
+vendor/
+composer.lock
+
+# Archivos de entorno o configuración local
+.env
+.env.local
+config.php
+
+# Cachés / logs
+*.log
+cache/
+storage/
+
+# Archivos temporales
+*.tmp
+*.bak
